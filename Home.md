@@ -5,7 +5,7 @@
 * Saska Dönges "etunimi"@s.helsinki.fi, saskeli @IRCnet
 * Julius Uusinarkaus, "julius@uusinarkaus.com", Telegram: @Klusteri
 * Juho Kostet
-* Jami Valorinta, "jami.valorinta@helsinki.fi", Telegram: @jamivalo
+* Jami Valorinta, "etunimi.sukunimi@helsinki.fi", Telegram: @jamivalo
 
 ## Aloitustilaisuus
 Kaikille pakollinen aloitustilaisuus tiistaina 19.12. klo 10:00 luokassa TBD. 
