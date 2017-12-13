@@ -4,7 +4,7 @@
 
 * Saska Dönges "etunimi"@s.helsinki.fi, saskeli @IRCnet
 * Julius Uusinarkaus, "julius@uusinarkaus.com", Telegram: @Klusteri
-* Juho Kostet
+* Juho Kostet, "etunimi.sukunimi@helsinki.fi", Telegram: @Avaruus
 * Jami Valorinta, "etunimi.sukunimi@helsinki.fi", Telegram: @jamivalo
 
 ## Aloitustilaisuus
