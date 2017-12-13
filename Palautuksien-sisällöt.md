@@ -1,31 +1,33 @@
 # Deadline 1: 
 
 * Palautus 1: 
+    * Sinulla on robotti (joko lainattuna tai oma)
     * Aihe päätetty. 
         * Juttele tarvittaessa ohjaajan kanssa.
     * Dokumentaatio: Määrittelydokumentti valmis. 
-    * Edistymisraportti numero 1: Kirjoitettu ensimmäinen Edistymisraportti (ks. [Palautukset](Palautukset))
-    * Versionhallinta: Alustettu versionhallinta (Github). Kaikki palautettava lisätään versionhallintaan, sähköpostilla ei palauteta mitään! Salli issuet vertaisarviointia varten, katso [Issueiden luonnin salliminen repoon](Issueiden-luonnin-salliminen-repoon)
+    * Edistymisraportti numero 1: Kirjoitettu ensimmäinen Edistymisraportti (ks. [Palautukset](../Palautukset))
+    * Versionhallinta: Alustettu versionhallinta (Github). Kaikki palautettava lisätään versionhallintaan, sähköpostilla ei palauteta mitään! Salli issuet vertaisarviointia varten, katso [Issueiden luonnin salliminen repoon](../Issueiden-luonnin-salliminen-repoon)
     * Rekisteröidytty labtooliin: [http://tiralabtool.herokuapp.com/register](http://tktl-labtool.herokuapp.com/register)
+    * Ympäristö asennettu ja toimivuus tarkastettu [Ympäristön pystyttäminen](../Ympäristön-pystyttäminen)
+    
 
 # Deadline 2:
 
 * Palautus 2:
     * Dokumentaatio: Kirjoitettu koodi on selkeää ja kommentoitua (esim. Javalla tehdyssä työssä Javadoc-kommentit).
-    * Edistymisraportti numero 2: ks. [Palautukset](Palautukset)
-    * Ohjelma: 
-    * Testaus: 
+    * Edistymisraportti numero 2: ks. [Palautukset](../Palautukset)
+    * Ohjelma: Ohjelmointi aloitettu. Robotti tekee jotain. 
 
 # Deadline 3:
 
 * Ensimmäiset vertaisarvioinnit jaetaan.
-* Salli issuet vertaisarviointia varten, katso [Issueiden luonnin salliminen repoon](Issueiden-luonnin-salliminen-repoon)
+* Salli issuet vertaisarviointia varten, katso [Issueiden luonnin salliminen repoon](../Issueiden-luonnin-salliminen-repoon)
 
 * Palautus 3: sunnuntaina 19.11. klo 23.59
     * Dokumentaatio: Kirjoitettu koodi selkeää ja kommentoitua.
     * Edistymisraportti numero 3
-    * Ohjelma: 
-    * Testaus: 
+    * Ohjelma: Robottiohjelma selkesti edistynyt tavoitteen mukaan. 
+    * Testaus: Mieti testausta, miten pystyt jatkossa validoimaan robotin toimintaa? 
 
 # Deadline 4:
 
@@ -35,8 +37,8 @@
     * Ensimmäinen vertaisarviointi tehtynä (Löydät linkin katselmoitavaan repoon labtoolista)
     * Dokumentaatio: Koodi kommentoitua. Aloitettu kirjoittamaan toteutus- ja testausdokumentaatiota.
     * Edistymisraportti numero 4
-    * Ohjelma:
-    * Testaus:
+    * Ohjelma: Selkeä edistys ohjelmassa. 
+    * Testaus: Testausdokumentissa lukee miten testausta on suoritettua ja miten sitä aiotaan suorittaa. HUOM: kurssi ei vaadi yksikkötestausta, mutta johdonmukainen käytännön testaaminen on tärkeää. 
 
 # Deadline 5:
 
@@ -45,7 +47,7 @@
    * Dokumentaatio: Koodi kommentoitua. Aloitettu kirjoittamaan toteutusdokumentaatiota.
    * Edistymisraportti numero 5
    * Ohjelma: Ohjelma pääosin valmis.
-   * Testaus: 
+   * Testaus: Testausdokumentissa dokumentoitu miten robottia on testattu ja perusteluja testauksen kattavuudesta. 
 
 # LOPULLINEN PALAUTUS 
 * Dokumentaatio: 
