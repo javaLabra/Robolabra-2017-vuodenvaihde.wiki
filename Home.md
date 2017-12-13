@@ -5,7 +5,7 @@
 * Saska Dönges "etunimi"@s.helsinki.fi, saskeli @IRCnet
 * Julius Uusinarkaus, "julius@uusinarkaus.com", Telegram: @Klusteri
 * Juho Kostet
-* Jami Valorinta
+* Jami Valorinta, "jami.valorinta@helsinki.fi", Telegram: @jamivalo
 
 ## Aloitustilaisuus
 Kaikille pakollinen aloitustilaisuus tiistaina 19.12. klo 10:00 luokassa TBD. 
@@ -39,8 +39,8 @@ Kurssin ensisijaisia tavoitteita ovat:
 * Oppia kirjoittamaan koodia roboteille 
 
 ## Arvosteluperusteet 
-* Ohjelma: 26 p
-   * Toimivuus ja ominaisuudet 16 p
+* Ohjelma: 25 p
+   * Toimivuus ja ominaisuudet 15 p
    * Dokumentoiva koodi (JavaDoc sekä itsedokumentoiva) 5 p
    * Ohjelmakoodin selkeys 5 p
 
@@ -50,9 +50,9 @@ Kurssin ensisijaisia tavoitteita ovat:
    * Testausdokumentti 3p
    * Käyttöohje 2p
 
-* Arvostelu kurssin aikana 14p
-    * Vertaisarvioinnit 2 x 2p = 4p
-    * Viikkopalautukset 5 x 2p = 10 p
+* Arvostelu kurssin aikana 15p
+    * Vertaisarvioinnit 2 * 1.5p = 4p
+    * Viikkopalautukset 6 x 2p = 11 p
 
 (Yhteensä 50 p)
 
