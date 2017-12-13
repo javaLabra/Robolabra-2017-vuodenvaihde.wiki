@@ -3,7 +3,7 @@
 ## Ohjaajat
 
 * Saska Dönges "etunimi"@s.helsinki.fi, saskeli @IRCnet
-* Julius Uusinarkaus
+* Julius Uusinarkaus, "julius@uusinarkaus.com", Telegram: @Klusteri
 * Juho Kostet
 * Jami Valorinta
 
