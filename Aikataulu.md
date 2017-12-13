@@ -47,14 +47,6 @@
    * Ohjelma: Ohjelma pääosin valmis.
    * Testaus: 
 
-# Deadline 6:
-
-* Palautus 6:
-   * Dokumentaatio: Kirjoitettu koodi kommentoitua. Toteutusdokumentaatiota kirjoitettu.
-   * Edistymisraportti numero 6
-   * Ohjelma:
-   * Testaus:
-
 # LOPULLINEN PALAUTUS 
 * Dokumentaatio: 
     * 100% selkeää ja kommentoitu koodi
