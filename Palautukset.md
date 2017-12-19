@@ -6,6 +6,9 @@ Ohjeet labtoolin käyttöön [täällä](Labtool).
 ## Viikkopalautukset
 Osa kurssipisteistä tulee harjoitustyön viikottaisen edistymisen perusteella. Varmista viikottaisen deadlinen lähestyessä, että repositoriosi on ajantasalla ja lisää sinne viikkoraportti. Edistymistä katsotaan vain kerran viikossa, mutta muutokset kannattaa pushata repositorioon vähintään joka kehityspäivän lopuksi. 
 
+## Pisteytys
+Yksi viikko on 2p arvoinen, erikoistilanteissa juttele ohjaajalle. Ennalta sopimaton myöhästyminen on 0p. 
+
 ## Viikkoraportin kirjoitus ja tuntikirjanpito
 Raportti on noin puolesta sivusta kahteen sivua pitkä. Raportti palautetaan aina viikkopalautuksen yhteydessä sijoitettuna samaan kansioon muun dokumentaation kanssa ja nimetään selkeästi, esim. Viikkoraportti 1. Lisää viikkoraporttiin myös kuinka paljon aikaa käytit viikon aikana työhön. Käytetty tuntimäärä ei vaikuta arvosteluun. 
 
