@@ -12,6 +12,8 @@ Kaikille pakollinen aloitustilaisuus tiistaina 19.12. klo 10:00 luokassa TBD.
 
 Jos et pääse paikalle, ota yhteyttä ohjaajaan. 
 
+[Aloitusluennon kalvot](https://docs.google.com/presentation/d/1itJ1AngB3IzAfYgBxNgVeOqRUSU36T_o6HYR-bDt54U/edit?usp=sharing)
+
 ## IRC ja telegram
 Kurssin IRC-kanava on ???  @IRCnet.
 Kurssin telegram kanava [t.me/robolabra](t.me/robolabra).
