@@ -39,7 +39,7 @@ Kurssin ensisijaisia tavoitteita ovat:
 * Oppia kirjoittamaan koodia roboteille 
 
 ## Arvosteluperusteet 
-* Ohjelma: 25 p
+* Ohjelma: 26 p
    * Toimivuus ja ominaisuudet 15 p
    * Dokumentoiva koodi (JavaDoc sekä itsedokumentoiva) 5 p
    * Ohjelmakoodin selkeys 5 p
@@ -50,9 +50,9 @@ Kurssin ensisijaisia tavoitteita ovat:
    * Testausdokumentti 3p
    * Käyttöohje 2p
 
-* Arvostelu kurssin aikana 15p
-    * Vertaisarvioinnit 2 * 1.5p = 4p
-    * Viikkopalautukset 6 x 2p = 11 p
+* Arvostelu kurssin aikana 14p
+    * Vertaisarvioinnit 2 * 2p = 4p
+    * Viikkopalautukset 5 x 2p = 10 p
 
 (Yhteensä 50 p)
 
