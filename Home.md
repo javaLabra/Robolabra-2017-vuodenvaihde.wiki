@@ -14,7 +14,7 @@ Jos et pääse paikalle, ota yhteyttä ohjaajaan.
 
 ## IRC ja telegram
 Kurssin IRC-kanava on ???  @IRCnet.
-Kurssin telegram kanava ???.
+Kurssin telegram kanava [t.me/robolabra](t.me/robolabra).
 
 ## Ohjaus
 * Ohjausajat sirotellaan satunnaisesti sinne minne mahtuvat.
