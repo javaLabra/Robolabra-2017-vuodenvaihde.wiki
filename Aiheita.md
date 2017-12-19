@@ -4,7 +4,7 @@ Edellisen robolabran palautuksia näet [tästä Youtube-videosta](https://www.yo
 
 * Katapultti, joka etsii kohteen (esim. mittaa etäisyyden) ja heittää pallon sitä kohti
 * Eri värisiä palloja lajitteleva robotti
-* Itsestään taskuun pysäköivä auto
+* Piirtävä robotti
 * Labyrintin ratkaisu
 * Henkilöitä seuraava robotti
 * Lego-osia lajitteleva robotti
