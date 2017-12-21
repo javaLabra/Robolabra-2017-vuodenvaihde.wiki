@@ -23,6 +23,9 @@ Kurssin telegram kanava [t.me/robolabra](t.me/robolabra).
 * Ota yhteyttä sähköpostilla tai telegrammissa jos haluaisit tavata johonkin muuhun aikaan
 * Ohjausaikoihin voi tulla muutoksia
 
+### Viikko 51
+Perjantai 22.12 12:15-14:00
+
 ## Demotilaisuus
 Ilmoitetaan kurssin edetessä.
 
