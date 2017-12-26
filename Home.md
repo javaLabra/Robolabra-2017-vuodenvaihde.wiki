@@ -30,6 +30,8 @@ Torstai 28.12. 12:15-14:00
 
 Perjantai 29.12 12:15-14:00
 
+## Aikataulu
+[kts. repo](https://github.com/javaLabra/Robolabra-2017-vuodenvaihde/blob/master/README.md)
 ## Demotilaisuus
 Ilmoitetaan kurssin edetessä.
 
