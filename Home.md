@@ -25,6 +25,9 @@ Kurssin telegram kanava [t.me/robolabra](t.me/robolabra).
 
 ### Viikko 51
 Perjantai 22.12 12:15-14:00
+### Viikko 52
+Torstai 28.12. 12:15-14:00
+Perjantai 29.12 12:15-14:00
 
 ## Demotilaisuus
 Ilmoitetaan kurssin edetessä.
