@@ -23,7 +23,7 @@
 * Ensimmäiset vertaisarvioinnit jaetaan.
 * Salli issuet vertaisarviointia varten, katso [Issueiden luonnin salliminen repoon](https://github.com/javaLabra/Robolabra-2017-vuodenvaihde/wiki/Issueiden-luonnin-salliminen-repoon)
 
-* Palautus 3: sunnuntaina 19.11. klo 23.59
+* Palautus 3:
     * Dokumentaatio: Kirjoitettu koodi selkeää ja kommentoitua.
     * Edistymisraportti numero 3
     * Ohjelma: Robottiohjelma selkesti edistynyt tavoitteen mukaan. 
